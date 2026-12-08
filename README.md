@@ -1,10 +1,15 @@
-<h1 align="center">KygekJoinUI</h1>
+# KygekJoinUI
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekJoinUI/releases"><img src="https://img.shields.io/github/downloads/thebigcrafter/KygekJoinUI/total?style=for-the-badge" alt="GitHub downloads" /></a>
-<a href="https://github.com/thebigcrafter/KygekJoinUI/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekJoinUI?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekJoinUI/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekJoinUI/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekJoinUI)](https://github.com/thebigcrafter/KygekJoinUI/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekJoinUI/total)](https://github.com/thebigcrafter/KygekJoinUI/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekJoinUI)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
+
+## Requirements
+
+- PHP 8.4.
+- Axolotl-PM API 5.0.0 minimum, with compatibility checked through PocketMine-MP release 5.52.0.
 
 # 📖 About
 
